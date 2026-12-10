@@ -1,0 +1,10 @@
+{
+  "name": "Remix Interactive Spatial Concept Canvas",
+  "description": "A real-time voice-controlled 3D spatial mindmap with AI-generated editorial photography and zero-chrome natural language manipulation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
